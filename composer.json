@@ -1,0 +1,26 @@
+{
+  "name": "dashifen/wp-cli-command",
+  "description": "As series of objects, based on my wp-handlers, that assist in the creation of custom WP CLI commands.",
+  "minimum-stability": "stable",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "David Dashifen Kees",
+      "email": "dashifen@dashifen.com",
+      "role": "developer"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Dashifen\\WP\\Handlers\\Commands\\": "src"
+    }
+  },
+  "require": {
+    "php": ">=8.5",
+    "dashifen/wp-handler": "^11"
+  },
+  "require-dev": {
+    "wp-cli/wp-cli": "^3"
+  }
+}
